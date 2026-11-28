@@ -55,6 +55,9 @@ To build a SQL-driven analytics solution that:
 ## Conclusion:
 Streamlytics demonstrates how structured SQL analysis can unlock meaningful insights from streaming platform data.
 The project reflects real-world data analyst workflows, combining database design, advanced SQL querying, and business-focused storytelling.
+👤 Author
+Fardeen Naik
+Aspiring Data Analyst | SQL 
 
 
 
